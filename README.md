@@ -31,4 +31,4 @@ Built together with Claude Code. **[Download it](https://github.com/Mefzix/cubin
 
 ## Tools
 
-<img src="assets/tools.svg" alt="AI: Claude, Claude Code, ChatGPT, Gemini, Antigravity, Copilot, OpenCode and MCP. Workflow: Git and GitHub. Languages: Python, C, JavaScript, HTML and CSS." width="100%">
+<img src="assets/ai-tools.svg" alt="AI: Claude, Claude Code, ChatGPT, Gemini, Antigravity, Copilot, OpenCode and MCP. Workflow: Git and GitHub. Languages: Python, C, JavaScript, HTML and CSS." width="100%">
