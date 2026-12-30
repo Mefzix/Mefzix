@@ -1,13 +1,14 @@
 <img src="assets/header.svg" alt="Rheyniel Santos. CS student. I learn by building things." width="100%">
 
 <p align="center">
-  <a href="https://github.com/Mefzix/cubing-timer"><img src="https://img.shields.io/badge/Latest_project-Cubing_Timer-2b6fe0?style=for-the-badge" alt="Latest project: Cubing Timer"></a>
-  <img src="https://img.shields.io/badge/Philippines-22a857?style=for-the-badge" alt="Philippines">
+  <b><a href="https://github.com/Mefzix/cubing-timer">Latest project: Cubing Timer</a></b> &nbsp;·&nbsp; <a href="https://github.com/Mefzix?tab=repositories">All projects</a>
 </p>
 
 ## About me
 
-I'm a computer science student from the Philippines. I like making things I actually use, breaking them, and figuring out why. Right now I'm working on Python, C and the web, and learning to build with AI tools.
+I'm a computer science student from the Philippines, focused on AI. I'm learning how AI agents and large language models work, and I learn by building with them. My latest project, a speedcubing timer, was made together with Claude Code, from the first idea to the release.
+
+I like making things I actually use, breaking them, and figuring out why.
 
 ## Featured project
 
@@ -30,9 +31,4 @@ Built together with Claude Code. **[Download it](https://github.com/Mefzix/cubin
 
 ## Tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-5C6BC0?style=flat-square&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<img src="assets/tools.svg" alt="AI: Claude, Claude Code and MCP. Workflow: Git and GitHub. Languages: Python, C, JavaScript, HTML and CSS." width="100%">
