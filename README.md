@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Rheyniel Santos. CS student. I learn by building things." width="100%">
+<img src="assets/header.svg" alt="Rheyniel Santos. CS student. I learn by building things." width="100%">
 
 <p align="center">
   <a href="https://github.com/Mefzix/cubing-timer"><img src="https://img.shields.io/badge/Latest_project-Cubing_Timer-2b6fe0?style=for-the-badge" alt="Latest project: Cubing Timer"></a>
